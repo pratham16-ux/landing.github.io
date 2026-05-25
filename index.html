@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly — Modern Tech Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <nav id="nav">
+     <div class="nav-logo">
+     <a href="index.html" >
+      <img src="https://snabsolutions.in/wp-content/uploads/2026/02/stackly-snab-solutions.png" alt="Stackly">
+    </a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="404.html">About</a></li>
+      <li><a href="404.html">service</a></li>
+      <li><a href="404.html">blog</a></li>
+      <li><a href="404.html">contact</a></li>
+      
+    </ul>
+
+    <div class="nav-actions">
+      <a href="404.html" class="nav-btn-ghost">Sign In</a>
+      <a href="404.html" class="nav-btn-solid">Get Started</a>
+    </div>
+
+   
+    <button id="hamburger" class="ham" aria-expanded="false" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  
+  <div id="mobileDrawer" class="mob-menu">
+    <ul>
+      <li><a href="index.html"     class="mob-link">Home</a></li>
+      <li><a href="404.html"          class="mob-link">About</a></li>
+      <li><a href="404.html"         class="mob-link">Service</a></li>
+      <li><a href="404.html"       class="mob-link">Blog</a></li>
+      <li><a href="404.html"    class="mob-link">contact</a></li>
+    
+    </ul>
+    <div class="mob-btns">
+      <a href="404.html" class="nav-btn-ghost">Sign In</a>
+      <a href="404.html" class="nav-btn-solid">Get Started</a>
+    </div>
+  </div>
+
+  <div id="drawerOverlay" class="mob-overlay"></div>
+
+
+  <section class="hero" id="home">
+
+    <div class="hero-slides">
+      <div class="hslide" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80')"></div>
+      <div class="hslide" style="background-image:url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1600&q=80')"></div>
+      <div class="hslide" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600&q=80')"></div>
+      <div class="hslide" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&q=80')"></div>
+    </div>
+
+    <div class="hero-overlay-dark"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-scanline"></div>
+
+   
+    <div class="morph-orb orb-a"></div>
+    <div class="morph-orb orb-b"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-wrap">
+      <div class="hero-left">
+        <div class="hero-chip">
+          <span class="chip-pulse"></span>
+          Now live — v2.0 platform
+        </div>
+
+        <h1 class="hero-h1">
+          <span class="line-reveal l1">Build</span>
+          <span class="line-reveal l2">Smarter</span>
+          <span class="line-reveal l3 accent-line">Systems.</span>
+        </h1>
+
+        <p class="hero-desc">
+          Stackly delivers end-to-end technology infrastructure — cloud, data, AI, and DevOps — so your team ships faster, scales confidently, and stays ahead.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#services" class="cta-primary">
+            Explore Services
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#how" class="cta-ghost">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 5.2c.3-.8 1.8-.9 2 .2.2.9-.8 1.3-.8 2v.3M7 10v.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            How It Works
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hstat">
+            <strong>500+</strong>
+            <span>Projects Shipped</span>
+          </div>
+          <div class="hstat-div"></div>
+          <div class="hstat">
+            <strong>99.9%</strong>
+            <span>Uptime SLA</span>
+          </div>
+          <div class="hstat-div"></div>
+          <div class="hstat">
+            <strong>48hr</strong>
+            <span>Avg Onboarding</span>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="hero-right">
+        <div class="tech-card tc1">
+          <span class="tc-dot green"></span>
+          Cloud Infrastructure
+          <span class="tc-badge">LIVE</span>
+        </div>
+        <div class="tech-card tc2">
+          <span class="tc-dot blue"></span>
+          AI / ML Pipeline
+          <span class="tc-badge">v2.1</span>
+        </div>
+        <div class="tech-card tc3">
+          <span class="tc-dot orange"></span>
+          DevOps Automation
+          <span class="tc-badge">NEW</span>
+        </div>
+        <div class="tech-card tc4">
+          <span class="tc-dot purple"></span>
+          Data Engineering
+          <span class="tc-badge">BETA</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="slide-dots">
+      <button class="sdot" aria-label="Slide 1"></button>
+      <button class="sdot" aria-label="Slide 2"></button>
+      <button class="sdot" aria-label="Slide 3"></button>
+      <button class="sdot" aria-label="Slide 4"></button>
+    </div>
+
+    <div class="scroll-cue">
+      <div class="scroll-cue-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+
+  <div class="ticker">
+    <div class="ticker-inner">
+      <div class="ticker-row">
+        <span>Cloud Architecture</span><em>✦</em>
+        <span>Kubernetes</span><em>✦</em>
+        <span>Machine Learning</span><em>✦</em>
+        <span>Data Pipelines</span><em>✦</em>
+        <span>CI/CD Automation</span><em>✦</em>
+        <span>Security Audits</span><em>✦</em>
+        <span>Microservices</span><em>✦</em>
+        <span>Edge Computing</span><em>✦</em>
+        <span>API Design</span><em>✦</em>
+        <span>Site Reliability</span><em>✦</em>
+        <!-- duplicate for seamless loop -->
+        <span>Cloud Architecture</span><em>✦</em>
+        <span>Kubernetes</span><em>✦</em>
+        <span>Machine Learning</span><em>✦</em>
+        <span>Data Pipelines</span><em>✦</em>
+        <span>CI/CD Automation</span><em>✦</em>
+        <span>Security Audits</span><em>✦</em>
+        <span>Microservices</span><em>✦</em>
+        <span>Edge Computing</span><em>✦</em>
+        <span>API Design</span><em>✦</em>
+        <span>Site Reliability</span><em>✦</em>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="section services-sec" id="services">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-label"><span class="label-pip"></span>What We Do</div>
+        <h2 class="sec-title">Services Built for Scale</h2>
+        <p class="sec-sub">From zero to production — every layer of your stack, covered.</p>
+      </div>
+
+      <div class="srv-grid">
+        <div class="srv-card reveal">
+          <div class="srv-num">01</div>
+          <span class="srv-icon">☁️</span>
+          <h3>Cloud Infrastructure</h3>
+          <p>Multi-cloud architecture, auto-scaling, cost optimisation, and 24/7 monitoring for AWS, GCP, and Azure environments.</p>
+          <div class="srv-tags">
+            <span>AWS</span><span>GCP</span><span>Terraform</span><span>Pulumi</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-num">02</div>
+          <span class="srv-icon">🤖</span>
+          <h3>AI / ML Engineering</h3>
+          <p>End-to-end machine learning pipelines, LLM integration, model training infrastructure, and real-time inference APIs.</p>
+          <div class="srv-tags">
+            <span>PyTorch</span><span>MLflow</span><span>Vertex AI</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-num">03</div>
+          <span class="srv-icon">⚙️</span>
+          <h3>DevOps &amp; Automation</h3>
+          <p>Continuous integration, zero-downtime deployments, infrastructure as code, and full observability stacks.</p>
+          <div class="srv-tags">
+            <span>GitHub Actions</span><span>ArgoCD</span><span>Helm</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-num">04</div>
+          <span class="srv-icon">📊</span>
+          <h3>Data Engineering</h3>
+          <p>Scalable data lakes, real-time streaming, ETL pipelines, and business intelligence dashboards.</p>
+          <div class="srv-tags">
+            <span>Spark</span><span>dbt</span><span>Kafka</span><span>BigQuery</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-num">05</div>
+          <span class="srv-icon">🔒</span>
+          <h3>Security &amp; Compliance</h3>
+          <p>Zero-trust architecture, penetration testing, SOC 2 readiness, and continuous compliance monitoring.</p>
+          <div class="srv-tags">
+            <span>SOC 2</span><span>ISO 27001</span><span>GDPR</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-num">06</div>
+          <span class="srv-icon">🚀</span>
+          <h3>Platform Engineering</h3>
+          <p>Internal developer platforms, service meshes, API gateways, and developer experience tooling.</p>
+          <div class="srv-tags">
+            <span>Backstage</span><span>Istio</span><span>Kong</span>
+          </div>
+          <div class="srv-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="stats-sec">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-box reveal">
+          <div class="stat-num">
+            <span class="count" data-target="500">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="stat-box reveal">
+          <div class="stat-num">
+            <span class="count" data-target="120">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <p>Enterprise Clients</p>
+        </div>
+        <div class="stat-box reveal">
+          <div class="stat-num">
+            <span class="count" data-target="99">0</span>
+            <span class="stat-plus">.9%</span>
+          </div>
+          <p>Uptime Guaranteed</p>
+        </div>
+        <div class="stat-box reveal">
+          <div class="stat-num">
+            <span class="count" data-target="48">0</span>
+            <span class="stat-plus">hr</span>
+          </div>
+          <p>Average Onboarding</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="section how-sec" id="how">
+    <div class="container">
+      <div class="sec-head centered reveal">
+        <div class="sec-label"><span class="label-pip"></span>Process</div>
+        <h2 class="sec-title">How It Works</h2>
+        <p class="sec-sub center">Four focused steps from discovery to deployment.</p>
+      </div>
+
+      <div class="how-progress">
+        <div class="how-prog-fill" id="howProgressFill"></div>
+      </div>
+
+      <div class="how-tabs">
+        <button class="how-tab active">01 · Discovery</button>
+        <button class="how-tab">02 · Architecture</button>
+        <button class="how-tab">03 · Build</button>
+        <button class="how-tab">04 · Launch</button>
+      </div>
+
+      <div class="how-panel-wrap">
+        <div class="how-panels">
+
+          <div class="how-panel active">
+            <div class="how-panel-left">
+              <div class="how-step-big">01</div>
+              <h3>Discovery &amp; Scoping</h3>
+              <p>We audit your current stack, identify bottlenecks, and define a clear technical roadmap aligned with your business goals.</p>
+              <ul>
+                <li>Infrastructure audit &amp; gap analysis</li>
+                <li>Team capability assessment</li>
+                <li>Roadmap &amp; milestone definition</li>
+                <li>Cost &amp; timeline estimation</li>
+              </ul>
+            </div>
+            <div class="how-panel-right">
+              <div class="how-metric green">
+                <div class="hm-icon">🔍</div>
+                <div class="hm-label">Avg Audit Time</div>
+                <div class="hm-val">3 days</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="how-panel">
+            <div class="how-panel-left">
+              <div class="how-step-big">02</div>
+              <h3>Architecture Design</h3>
+              <p>Our architects design a scalable, secure, and cost-efficient system blueprint tailored to your scale and compliance needs.</p>
+              <ul>
+                <li>System design &amp; diagrams</li>
+                <li>Security &amp; compliance review</li>
+                <li>Tech stack finalisation</li>
+                <li>Proof-of-concept builds</li>
+              </ul>
+            </div>
+            <div class="how-panel-right">
+              <div class="how-metric blue">
+                <div class="hm-icon">🏗️</div>
+                <div class="hm-label">Design Sprints</div>
+                <div class="hm-val">1 week</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="how-panel">
+            <div class="how-panel-left">
+              <div class="how-step-big">03</div>
+              <h3>Build &amp; Integrate</h3>
+              <p>Agile delivery in two-week sprints. Full CI/CD pipelines, automated testing, and continuous stakeholder demos.</p>
+              <ul>
+                <li>Two-week sprint cycles</li>
+                <li>Automated testing &amp; QA</li>
+                <li>Staging environment parity</li>
+                <li>Weekly progress reviews</li>
+              </ul>
+            </div>
+            <div class="how-panel-right">
+              <div class="how-metric orange">
+                <div class="hm-icon">⚡</div>
+                <div class="hm-label">Sprint Velocity</div>
+                <div class="hm-val">2 weeks</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="how-panel">
+            <div class="how-panel-left">
+              <div class="how-step-big">04</div>
+              <h3>Launch &amp; Support</h3>
+              <p>Zero-downtime production deployments, runbook handoffs, and ongoing SRE support to keep everything running smoothly.</p>
+              <ul>
+                <li>Blue/green deployments</li>
+                <li>24/7 on-call SRE coverage</li>
+                <li>Runbook &amp; docs handoff</li>
+                <li>Post-launch optimisation</li>
+              </ul>
+            </div>
+            <div class="how-panel-right">
+              <div class="how-metric purple">
+                <div class="hm-icon">🚀</div>
+                <div class="hm-label">Deployment Time</div>
+                <div class="hm-val">&lt; 1hr</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="how-nav">
+        <button class="how-nav-btn" id="howPrev" aria-label="Previous step">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span class="how-counter" id="howCounter">1 / 4</span>
+        <button class="how-nav-btn" id="howNext" aria-label="Next step">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="section tech-sec" id="tech">
+    <div class="container">
+      <div class="tech-grid">
+        <div>
+          <div class="sec-head reveal">
+            <div class="sec-label"><span class="label-pip"></span>Tech Stack</div>
+            <h2 class="sec-title">Built on the Best Tools</h2>
+            <p class="sec-sub">We work across the full modern stack — cloud-native, open source, and battle-tested.</p>
+          </div>
+
+          <div class="pill-row reveal">
+            <span class="pill">Kubernetes</span>
+            <span class="pill">Terraform</span>
+            <span class="pill">AWS</span>
+            <span class="pill">GCP</span>
+            <span class="pill">Azure</span>
+            <span class="pill">Python</span>
+            <span class="pill">Go</span>
+            <span class="pill">Rust</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Redis</span>
+            <span class="pill">Kafka</span>
+            <span class="pill">Spark</span>
+            <span class="pill">dbt</span>
+            <span class="pill">Airflow</span>
+            <span class="pill">Prometheus</span>
+            <span class="pill">Grafana</span>
+            <span class="pill">Istio</span>
+            <span class="pill">Helm</span>
+          </div>
+        </div>
+
+        <div class="tech-tiles reveal">
+          <div class="t-tile">
+            <div class="t-tile-icon">🧩</div>
+            <div>
+              <h4>Modular Architecture</h4>
+              <p>Each service is independently deployable, testable, and replaceable — no monolith lock-in.</p>
+            </div>
+          </div>
+          <div class="t-tile">
+            <div class="t-tile-icon">📡</div>
+            <div>
+              <h4>Real-Time Observability</h4>
+              <p>Full-stack tracing, metrics, and alerting from day one — Prometheus, Grafana, and OpenTelemetry.</p>
+            </div>
+          </div>
+          <div class="t-tile">
+            <div class="t-tile-icon">🔐</div>
+            <div>
+              <h4>Security by Default</h4>
+              <p>Zero-trust networking, secret management, mTLS everywhere, and automated vulnerability scanning.</p>
+            </div>
+          </div>
+          <div class="t-tile">
+            <div class="t-tile-icon">⚖️</div>
+            <div>
+              <h4>Infinite Scalability</h4>
+              <p>Horizontal auto-scaling, global CDN, and multi-region failover — handles any traffic spike.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section impact-sec" id="impact">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-label"><span class="label-pip"></span>Impact</div>
+        <h2 class="sec-title">Real Results, Real Fast</h2>
+        <p class="sec-sub">Measured outcomes from clients who trusted us with their critical infrastructure.</p>
+      </div>
+
+      <div class="impact-layout">
+        <div class="impact-list">
+          <div class="impact-item reveal">
+            <div class="ii-icon">⚡</div>
+            <div>
+              <h4>3× Faster Deployments</h4>
+              <p>CI/CD automation reduced average deployment time from 4 hours to 40 minutes across our client base.</p>
+            </div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="ii-icon">💰</div>
+            <div>
+              <h4>40% Cloud Cost Reduction</h4>
+              <p>Right-sizing, reserved instances, and automated resource cleanup cut cloud bills in half for most clients.</p>
+            </div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="ii-icon">🛡️</div>
+            <div>
+              <h4>Zero Security Incidents</h4>
+              <p>Our clients have logged zero critical security incidents in production since adopting our security stack.</p>
+            </div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="ii-icon">📈</div>
+            <div>
+              <h4>10× Engineering Velocity</h4>
+              <p>Internal developer platforms dramatically reduced toil, letting teams focus on product features.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="impact-highlight reveal">
+          <div class="ih-num">₹ 2.4Cr</div>
+          <h3>Average Annual Savings Per Enterprise Client</h3>
+          <p>Through infrastructure optimisation, automation, and reduced incident downtime, our clients see measurable ROI within the first quarter.</p>
+
+          <div class="prog-item">
+            <div class="prog-meta"><span>Infrastructure Cost</span><span>−40%</span></div>
+            <div class="prog-bar"><div class="prog-fill" style="width:40%"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-meta"><span>Deployment Frequency</span><span>+180%</span></div>
+            <div class="prog-bar"><div class="prog-fill" style="width:80%"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-meta"><span>Mean Time to Recovery</span><span>−75%</span></div>
+            <div class="prog-bar"><div class="prog-fill" style="width:75%"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-meta"><span>Developer Satisfaction</span><span>+92%</span></div>
+            <div class="prog-bar"><div class="prog-fill" style="width:92%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section eco-sec" id="ecosystem">
+    <div class="container">
+      <div class="sec-head centered reveal">
+        <div class="sec-label"><span class="label-pip"></span>Ecosystem</div>
+        <h2 class="sec-title">Integrated with Your World</h2>
+        <p class="sec-sub center">We plug into the tools your team already loves.</p>
+      </div>
+
+      <div class="eco-marquee">
+        <div class="eco-track" id="ecoTrack">
+          <span class="eco-badge">GitHub</span>
+          <span class="eco-badge">GitLab</span>
+          <span class="eco-badge">Jira</span>
+          <span class="eco-badge">Confluence</span>
+          <span class="eco-badge">Slack</span>
+          <span class="eco-badge">PagerDuty</span>
+          <span class="eco-badge">Datadog</span>
+          <span class="eco-badge">New Relic</span>
+          <span class="eco-badge">Sentry</span>
+          <span class="eco-badge">Snyk</span>
+          <span class="eco-badge">HashiCorp Vault</span>
+          <span class="eco-badge">Okta</span>
+          <span class="eco-badge">Auth0</span>
+          <span class="eco-badge">Cloudflare</span>
+          <span class="eco-badge">Vercel</span>
+          <span class="eco-badge">Netlify</span>
+      
+          <span class="eco-badge">GitHub</span>
+          <span class="eco-badge">GitLab</span>
+          <span class="eco-badge">Jira</span>
+          <span class="eco-badge">Confluence</span>
+          <span class="eco-badge">Slack</span>
+          <span class="eco-badge">PagerDuty</span>
+          <span class="eco-badge">Datadog</span>
+          <span class="eco-badge">New Relic</span>
+          <span class="eco-badge">Sentry</span>
+          <span class="eco-badge">Snyk</span>
+          <span class="eco-badge">HashiCorp Vault</span>
+          <span class="eco-badge">Okta</span>
+          <span class="eco-badge">Auth0</span>
+          <span class="eco-badge">Cloudflare</span>
+          <span class="eco-badge">Vercel</span>
+          <span class="eco-badge">Netlify</span>
+        </div>
+      </div>
+
+      <div class="eco-grid">
+        <div class="eco-feat reveal">
+          <div class="ef-i">🔗</div>
+          <div>
+            <h4>100+ Integrations</h4>
+            <p>Native connectors for every major cloud, SaaS tool, and internal system via REST, GraphQL, or Webhooks.</p>
+          </div>
+        </div>
+        <div class="eco-feat reveal">
+          <div class="ef-i">🤝</div>
+          <div>
+            <h4>Partner Certified</h4>
+            <p>AWS Advanced Partner, Google Cloud Partner, and Microsoft Azure Certified — you get best-in-class expertise.</p>
+          </div>
+        </div>
+        <div class="eco-feat reveal">
+          <div class="ef-i">📦</div>
+          <div>
+            <h4>Bring Your Own Stack</h4>
+            <p>We work with what you have. No forced migrations, no vendor lock-in, no opinionated rip-and-replace.</p>
+          </div>
+        </div>
+        <div class="eco-feat reveal">
+          <div class="ef-i">🌍</div>
+          <div>
+            <h4>Global Coverage</h4>
+            <p>Teams and infrastructure across APAC, EMEA, and Americas — follow-the-sun support included.</p>
+          </div>
+        </div>
+        <div class="eco-feat reveal">
+          <div class="ef-i">📖</div>
+          <div>
+            <h4>Open Standards</h4>
+            <p>Built on CNCF-approved projects, OpenAPI specs, and open-source tooling. No proprietary black boxes.</p>
+          </div>
+        </div>
+        <div class="eco-feat reveal">
+          <div class="ef-i">⚙️</div>
+          <div>
+            <h4>Automated Compliance</h4>
+            <p>Policy-as-code keeps you SOC 2, ISO 27001, and GDPR compliant — automatically, continuously.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section class="section testi-sec" id="testimonials">
+    <div class="container">
+      <div class="sec-head centered reveal">
+        <div class="sec-label"><span class="label-pip"></span>Testimonials</div>
+        <h2 class="sec-title">Trusted by Engineering Leaders</h2>
+        <p class="sec-sub center">Don't take our word for it — hear from the teams shipping with Stackly.</p>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Stackly took our deployment pipeline from a weekly nightmare to a fully automated process. We ship 10× more often with zero stress."</p>
+          <div class="testi-auth">
+            <div class="testi-ava">👩‍💻</div>
+            <div>
+              <strong>Priya Nair</strong>
+              <span>VP Engineering, FinFlow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Their data engineering team built a real-time analytics platform in 6 weeks that would have taken our team 6 months. Truly impressive."</p>
+          <div class="testi-auth">
+            <div class="testi-ava">👨‍💼</div>
+            <div>
+              <strong>Arjun Mehta</strong>
+              <span>CTO, LogistiQ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Cloud costs were out of control. Stackly cut our AWS bill by 42% in 60 days while actually improving performance. ROI was immediate."</p>
+          <div class="testi-auth">
+            <div class="testi-ava">👩‍🔬</div>
+            <div>
+              <strong>Sneha Rao</strong>
+              <span>Head of Infra, MedCore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- brand col -->
+        
+           <div class="brand-col">
+                <a href="index.html" class="site-logo">
+      <img src="https://snabsolutions.in/wp-content/uploads/2026/02/stackly-snab-solutions.png" alt="Stackly">
+    </a>
+            <p>Modern infrastructure, delivered. We help engineering teams build, scale, and secure their systems with speed and confidence.</p>
+            <p class="nl-label">Stay in the loop</p>
+            <div class="nl-row">
+              <input type="email" placeholder="your@email.com" aria-label="Email address" />
+              <button type="button">Subscribe</button>
+            </div>
+            <div class="socials">
+              <!-- Twitter / X -->
+              <a href="#" class="soc-btn" aria-label="Twitter">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="#" class="soc-btn" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <!-- GitHub -->
+              <a href="#" class="soc-btn" aria-label="GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a href="#" class="soc-btn" aria-label="YouTube">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        
+          <div class="f-col">
+            <h4>Services</h4>
+            <a href="#services">Cloud Infrastructure</a>
+            <a href="#services">AI / ML Engineering</a>
+            <a href="#services">DevOps Automation</a>
+            <a href="#services">Data Engineering</a>
+            <a href="#services">Security &amp; Compliance</a>
+          </div>
+
+          <div class="f-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Case Studies</a>
+            <a href="#">Press Kit</a>
+          </div>
+
+
+          <div class="f-col">
+            <h4>Contact</h4>
+            <div class="f-contact">
+              <span class="f-ci">📍</span>
+              <span>Koramangala, Bengaluru<br>Karnataka 560034, IN</span>
+            </div>
+            <div class="f-contact">
+              <span class="f-ci">✉️</span>
+              <span>hello@stackly.dev</span>
+            </div>
+            <div class="f-contact">
+              <span class="f-ci">📞</span>
+              <span>+91 80 4567 8900</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Stackly Technologies Pvt. Ltd. All rights reserved.</p>
+        <div class="fb-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
